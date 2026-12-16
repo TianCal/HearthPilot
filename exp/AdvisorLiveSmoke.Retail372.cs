@@ -600,7 +600,7 @@ internal static partial class TurnValueExperiment
             var seal = game.Player1.HandZone.Single();
             Assert(PoweredUp.IsMet(seal), "Arcane Seal did not detect the imported starting C'Thun");
             Play(game, seal.Id);
-            Assert(game.Player1.BaseMana == 6 && game.Player1.RemainingMana == 1,
+            Assert(game.Player1.BaseMana == 6 && game.Player1.RemainingMana == 0,
                 "C'Thun Druid Arcane Seal did not grant an empty Mana Crystal");
             ResolveSummonChoice(game);
             Console.WriteLine($"advisor-live-smoke: {label} imported and simulated with 0 warnings");
@@ -667,7 +667,7 @@ internal static partial class TurnValueExperiment
                 "Arcane Seal lost the C'Thun start-deck condition in the fair clone");
             var after = fair.Apply(BotAction.From(PlayOption(fair.FingerprintGame.Player1.Options(),
                 fair.FingerprintGame.Player1.HandZone.Single().Id))).FingerprintGame;
-            Assert(after.Player1.BaseMana == 6 && after.Player1.RemainingMana == 1,
+            Assert(after.Player1.BaseMana == 6 && after.Player1.RemainingMana == 0,
                 "Arcane Seal needs to grant an empty Mana Crystal");
             ResolveSummonChoice(after);
 
@@ -694,7 +694,7 @@ internal static partial class TurnValueExperiment
             game = Build(request);
             Assert(!PoweredUp.IsMet(game.Player1.HandZone.Single()), "Arcane Seal highlighted with only C'Thun ability progress");
             Play(game, game.Player1.HandZone.Single().Id);
-            Assert(game.Player1.BaseMana == 10 && game.Player1.RemainingMana == 6 && game.Player1.Choice == null,
+            Assert(game.Player1.BaseMana == 10 && game.Player1.RemainingMana == 5 && game.Player1.Choice == null,
                 "Arcane Seal exceeded the Mana Crystal cap or offered an unearned C'Thun choice");
         }
 

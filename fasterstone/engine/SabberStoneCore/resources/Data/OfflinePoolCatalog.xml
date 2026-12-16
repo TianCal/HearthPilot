@@ -20164,9 +20164,9 @@
       <Dependency cardId="DMF_004t1e" />
       <Dependency cardId="DMF_004t5e" />
     </Card>
-    <Card dbfId="132663" cardId="BE_EVENT_106" scope="Inactive" set="EVENT" proofKey="AdvisorLiveSmoke" registrationKind="standard-module" type="SPELL" cost="4" attack="0" health="0" rarity="EPIC" spellSchool="ARCANE">
+    <Card dbfId="132663" cardId="BE_EVENT_106" scope="Inactive" set="EVENT" proofKey="AdvisorLiveSmoke" registrationKind="standard-module" type="SPELL" cost="5" attack="0" health="0" rarity="EPIC" spellSchool="ARCANE">
       <Class name="DRUID" />
-      <Tag id="48" value="4" />
+      <Tag id="48" value="5" />
       <Tag id="199" value="2" />
       <Tag id="202" value="5" />
       <Tag id="203" value="4" />
